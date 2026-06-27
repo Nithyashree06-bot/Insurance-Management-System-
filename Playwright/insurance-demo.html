@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Insurance System Demo</title>
+</head>
+<body>
+
+<h2>Policy Quote Form</h2>
+
+<label>Customer Name:</label>
+<input type="text"><br><br>
+
+<label>Policy Type:</label>
+<select>
+  <option>Health</option>
+  <option>Life</option>
+</select><br><br>
+
+<label>Age:</label>
+<input type="number"><br><br>
+
+<button onclick="generateQuote()">Get Quote</button>
+
+<p id="quoteResult"></p>
+
+<hr>
+
+<h2>Claim Request</h2>
+
+<label>Policy ID:</label>
+<input type="text"><br><br>
+
+<label>Claim Amount:</label>
+<input type="number"><br><br>
+
+<button onclick="submitClaim()">Submit Claim</button>
+
+<p id="claimResult"></p>
+
+<script>
+function generateQuote(){
+  document.getElementById("quoteResult").innerHTML =
+  "Policy Quote Generated: ₹5000";
+}
+
+function submitClaim(){
+  document.getElementById("claimResult").innerHTML =
+  "Claim Submitted Successfully";
+}
+</script>
+
+</body>
+</html>
